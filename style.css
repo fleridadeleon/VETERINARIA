@@ -1,0 +1,121 @@
+/* Variables de Color */
+:root {
+    --primary-color: #2C3E50;
+    --secondary-color: #18BC9C;
+    --accent-color: #F39C12;
+    --light-bg: #f8f9fa;
+}
+
+/* Globales */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    padding-top: 70px;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.bg-primary { background-color: var(--primary-color) !important; }
+.navbar-brand { font-size: 1.5rem; letter-spacing: 1px; }
+
+/* Hero Section */
+.hero-image {
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-overlay {
+    background: rgba(44, 62, 80, 0.6);
+    height: 100%;
+}
+
+/* Cards y Efectos */
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15) !important;
+}
+
+.service-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Equipo */
+.team-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--secondary-color);
+}
+
+/* Carrusel y Testimonios */
+.testimonial-card {
+    background: #fff;
+    color: #333;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 10px;
+    position: relative;
+    border: 3px solid;
+    animation: rainbowBorder 5s infinite;
+}
+
+@keyframes rainbowBorder {
+    0% { border-color: #ff0000; }
+    25% { border-color: #00ff00; }
+    50% { border-color: #0000ff; }
+    75% { border-color: #ffff00; }
+    100% { border-color: #ff0000; }
+}
+
+.user-heartbeat {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid var(--secondary-color);
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    14% { transform: scale(1.1); }
+    28% { transform: scale(1); }
+    42% { transform: scale(1.1); }
+    70% { transform: scale(1); }
+}
+
+.custom-ctrl {
+    width: 50px;
+    opacity: 1;
+}
+
+.carousel-control-prev { left: -60px; }
+.carousel-control-next { right: -60px; }
+
+/* Contacto */
+.contact-info-card {
+    transition: all 0.3s ease;
+}
+
+.contact-info-card:hover {
+    transform: scale(1.05);
+    background-color: var(--secondary-color) !important;
+    color: white !important;
+}
+
+.contact-info-card:hover p { color: white !important; }
+
+/* Responsive */
+@media (max-width: 992px) {
+    .carousel-control-prev, .carousel-control-next {
+        display: none;
+    }
+}
